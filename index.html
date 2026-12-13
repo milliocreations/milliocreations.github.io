@@ -4,7 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="dark" />
-    <meta name="description" content="Millio Creations (MiCs) — Portafolios 2014–2026. Diseño, creatividad y nuevas ideas en constante evolución. Diseño gráfico, libros y apps de Emilio." />
+    <meta name="google-site-verification" content="WwWFF5sjRRQTq8EHzGI8JfierSkbVSW-sCEUVb3OVYc" />
+    <meta name="description" content="Millio Creations (MiCs) — Portafolios 2014–2026. Diseño, creatividad y nuevas ideas en constante evolución. Millio Library, PomoLab Engine y Calculadora MiCs, de Emilio." />
     <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
          lives outside the artifact's routes and 404s. -->
     <link rel="icon" href="data:," />
@@ -91,7 +92,12 @@
         font-size: 1.02rem;
       }
 
-      /* ---------- Proyecto destacado ---------- */
+      /* ---------- Proyectos ---------- */
+      .projects {
+        display: flex;
+        flex-direction: column;
+        gap: 1.25rem;
+      }
       .project {
         background: var(--panel);
         border: 1px solid var(--panel-edge);
@@ -166,6 +172,31 @@
         color: var(--muted);
         text-align: center;
       }
+      .project .kind.coral { color: #ff9d97; }
+      .project .kind.violet { color: #a892ff; }
+      .cta.coral { background: #cb564f; }
+      .cta.coral:hover { background: #b34842; }
+      .status {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        border: 1px solid var(--panel-edge);
+        color: var(--text);
+        font-weight: 700;
+        font-size: 1rem;
+        padding: 0.9rem 1.5rem;
+        min-height: 48px;
+        border-radius: 999px;
+        white-space: nowrap;
+        background: rgba(255, 255, 255, 0.03);
+      }
+      .status .pulse {
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: var(--green);
+        flex: none;
+      }
       .more-projects {
         color: var(--muted);
         margin: 1.25rem 0 0;
@@ -191,6 +222,12 @@
         line-height: 1.1;
       }
       .brand .years span { color: var(--violet); }
+      .brand .slogan {
+        font-size: 1.05rem;
+        font-style: italic;
+        color: var(--text);
+        margin: 0 0 1rem;
+      }
       .brand .years-label {
         font-family: "IBM Plex Mono", monospace;
         font-size: 0.8rem;
@@ -243,59 +280,66 @@
         <h2>Proyectos</h2>
         <p class="section-lead">Las aplicaciones y publicaciones que viven bajo la marca Millio Creations.</p>
 
-        <article class="project">
-          <div>
-            <p class="kind">Aplicación web · Lector</p>
-            <h3>Millio Library</h3>
-            <p class="desc">Un lector web para PDF, ePub y Word: sube tus documentos, organízalos en colecciones y subraya lo importante con la cápsula de colores, como un rotulador sobre papel.</p>
-            <ul class="chips">
-              <li>PDF · ePub · Word</li>
-              <li>Subrayado</li>
-              <li>Colecciones</li>
-              <li>Claro / oscuro</li>
-            </ul>
-          </div>
-          <div class="cta-wrap">
-            <a class="cta" href="https://www.milliocreations.com/millio-library">Abrir Millio Library <span class="arrow" aria-hidden="true">→</span></a>
-            <span class="url">milliocreations.com/millio-library</span>
-          </div>
-        </article>
+        <div class="projects">
+          <article class="project">
+            <div>
+              <p class="kind">Aplicación web · Lector</p>
+              <h3>Millio Library</h3>
+              <p class="desc">Un lector web para PDF, ePub y Word: sube tus documentos, organízalos en colecciones, marca lo que quieres leer después y subraya lo importante con la cápsula de colores, como un rotulador sobre papel. Guarda el documento con tus marcas y sincronízalo con tu cuenta de Google.</p>
+              <ul class="chips">
+                <li>PDF · ePub · Word</li>
+                <li>Subrayado</li>
+                <li>Colecciones</li>
+                <li>Leer después</li>
+                <li>PDF de hasta 300 páginas</li>
+                <li>Claro / oscuro</li>
+              </ul>
+            </div>
+            <div class="cta-wrap">
+              <a class="cta" href="https://www.milliocreations.com/millio-library">Abrir Millio Library <span class="arrow" aria-hidden="true">→</span></a>
+              <span class="url">milliocreations.com/millio-library</span>
+            </div>
+          </article>
 
-        <article class="project">
-          <div>
-            <p class="kind">Aplicación web · Pomodoro</p>
-            <h3>PomoLab Engine</h3>
-            <p class="desc">Un temporizador Pomodoro directo y sin distracciones, pensado para gente multitarea: tareas al costado, bucle de ciclos y la técnica del enfoque anclado.</p>
-            <ul class="chips">
-              <li>Pomodoro</li>
-              <li>Tareas</li>
-              <li>Bucle</li>
-              <li>6 idiomas</li>
-            </ul>
-          </div>
-          <div class="cta-wrap">
-            <a class="cta" href="https://www.milliocreations.com/PomoLab-Engine">Abrir PomoLab Engine <span class="arrow" aria-hidden="true">→</span></a>
-            <span class="url">milliocreations.com/PomoLab-Engine</span>
-          </div>
-        </article>
+          <article class="project">
+            <div>
+              <p class="kind coral">Aplicación web · Enfoque</p>
+              <h3>PomoLab Engine</h3>
+              <p class="desc">Un temporizador Pomodoro para concentrarte sin agobio: sesiones de enfoque y descansos que pueden empezar solos o cuando tú digas, campana al terminar y el tic-tac de los últimos 5 segundos, lista de tareas, seguimiento de tus horas y tu racha, y Pomi, el tomate que te acompaña con consejos para bajar la ansiedad. Inicia sesión con Google y lleva tu progreso a cualquier dispositivo.</p>
+              <ul class="chips">
+                <li>Pomodoro</li>
+                <li>Tareas</li>
+                <li>Seguimiento</li>
+                <li>Inicio automático o manual</li>
+                <li>6 idiomas</li>
+                <li>Sincronización con Google</li>
+              </ul>
+            </div>
+            <div class="cta-wrap">
+              <a class="cta coral" href="https://www.milliocreations.com/PomoLab-Engine">Abrir PomoLab Engine <span class="arrow" aria-hidden="true">→</span></a>
+              <span class="url">milliocreations.com/PomoLab-Engine</span>
+            </div>
+          </article>
 
-        <!-- Calculadora MiCs: tarjeta nueva. Sin botón de descarga porque aún está en prueba cerrada. -->
-        <article class="project">
-          <div>
-            <p class="kind">Aplicación Android · Calculadora</p>
-            <h3>Calculadora MiCs</h3>
-            <p class="desc">Una calculadora para Android con modo estándar y científico, calculadora de fechas, memoria e historial. Ahora mismo está en prueba cerrada.</p>
-            <ul class="chips">
-              <li>Estándar / Científica</li>
-              <li>Fechas</li>
-              <li>Memoria</li>
-              <li>En prueba cerrada</li>
-            </ul>
-          </div>
-          <div class="cta-wrap">
-            <span class="url">En prueba cerrada</span>
-          </div>
-        </article>
+          <article class="project">
+            <div>
+              <p class="kind violet">App Android · Calculadora</p>
+              <h3>Calculadora MiCs</h3>
+              <p class="desc">La calculadora de Millio Creations para Android: modo estándar y científico —con trigonometría en el científico—, calculadora de fechas, historial y memoria, con tema claro, oscuro o según el sistema. La versión 1.4 ya está subida a la prueba cerrada de Google Play, camino de su lanzamiento, y su versión web ya está en marcha.</p>
+              <ul class="chips">
+                <li>Estándar · Científica</li>
+                <li>Fechas</li>
+                <li>Historial y memoria</li>
+                <li>Claro / oscuro</li>
+                <li>Versión web en camino</li>
+              </ul>
+            </div>
+            <div class="cta-wrap">
+              <span class="status"><span class="pulse" aria-hidden="true"></span>v1.4 en prueba cerrada</span>
+              <span class="url">Google Play</span>
+            </div>
+          </article>
+        </div>
 
         <p class="more-projects">El resto del portafolio — diseño gráfico y libros — se irá publicando en esta página.</p>
       </section>
@@ -305,9 +349,12 @@
         <div class="brand">
           <div>
             <p><strong>Millio Creations (MiCs)</strong> es la marca paraguas de Emilio, diseñador gráfico. Bajo ella reúne todo su trabajo: diseño, libros y aplicaciones.</p>
-            <p>Cada proyecto tiene su propia identidad y su propio logo, y todos comparten la misma idea: diseño, creatividad y nuevas ideas en constante evolución.</p>
-            <!-- Slogan de Millio Creations. -->
-            <p><strong>Building my own ideas, helping you build yours.</strong></p>
+            <p class="slogan">Building my own ideas, helping you build yours.</p>
+            <p>Diseño · Código · Escritura · Ilustración. Cada proyecto tiene su propia identidad — Millio Library, PomoLab Engine, Calculadora MiCs — y todos comparten la misma idea: diseño, creatividad y nuevas ideas en constante evolución.</p>
+            <ul class="chips" aria-label="Redes de Millio Creations">
+              <li>Instagram · @milliocreations</li>
+              <li>YouTube · @milliocreations</li>
+            </ul>
           </div>
           <div>
             <p class="years">2014 <span>–</span> 2026</p>
