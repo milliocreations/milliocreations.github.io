@@ -175,6 +175,11 @@
       .project .kind.violet { color: #a892ff; }
       .cta.coral { background: #cb564f; }
       .cta.coral:hover { background: #b34842; }
+      /* Botón violeta de Calculadora MiCs, a juego con su tarjeta. */
+      .cta.violet { background: var(--violet); }
+      .cta.violet:hover { background: #684ee0; }
+      /* La nota de prueba cerrada va debajo del botón, con un poco de aire. */
+      .cta-wrap .status { margin-top: 0.7rem; }
       .status {
         display: inline-flex;
         align-items: center;
@@ -334,8 +339,10 @@
               </ul>
             </div>
             <div class="cta-wrap">
+              <!-- Enlace a la Calculadora MiCs web, como en las demás tarjetas. -->
+              <a class="cta violet" href="https://www.milliocreations.com/calculadora-mics-web/">Abrir Calculadora MiCs <span class="arrow" aria-hidden="true">→</span></a>
+              <span class="url">milliocreations.com/calculadora-mics-web</span>
               <span class="status"><span class="pulse" aria-hidden="true"></span>v1.4 en prueba cerrada</span>
-              <span class="url">Google Play</span>
             </div>
           </article>
         </div>
