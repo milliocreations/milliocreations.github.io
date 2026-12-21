@@ -107,4 +107,5 @@ const nodes=[];const walker=document.createTreeWalker(document.body,NodeFilter.S
 while(walker.nextNode()){const n=walker.currentNode;if(n.parentElement.closest('script'))continue;const t=n.textContent.trim();if(t)nodes.push([n,n.textContent]);}
 function setLang(code){document.documentElement.lang=code;document.documentElement.dir=code=='he'?'rtl':'ltr';
 nodes.forEach(([n,orig])=>{let out=orig;Object.keys(I18N.en).sort((a,b)=>b.length-a.length).forEach(k=>{if(out.includes(k))out=out.split(k).join(I18N[code][k]||k);});n.textContent=out;});}
-</script></body></html>
+</script><script>const about=document.querySelector('.about'),arrow=document.getElementById('click');
+about.addEventListener('mousemove',e=>{const r=about.getBoundingClientRect();arrow.style.left=(e.clientX-r.left+14)+'px';arrow.style.top=(e.clientY-r.top+14)+'px';});</script></body></html>
